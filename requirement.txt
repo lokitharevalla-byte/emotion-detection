@@ -1,0 +1,7 @@
+librosa
+numpy
+sounddevice
+scipy
+scikit-learn
+audioread
+soundfile
